@@ -31,7 +31,10 @@ const CreatePage=()=>{
     }
     const handleAddProduct = async () =>{
         const {success,message}= await createProduct(newProduct);
+
+
         if(!success){ console.log("Error",message)}
+        
         else{console.log("success",message)}
     }
 
